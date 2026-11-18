@@ -8,8 +8,8 @@ and aFRR capacity prices (regelleistung.net). All series are turned into local (
   six four-hour products per direction (POS_00_04 ... NEG_20_24), German average and marginal
   capacity prices in EUR per MW and hour.
 
-The SMARD and netztransparenz clients are adapted from github.com/michaelserikov/de-power-market-ppa
-and github.com/michaelserikov/de-weather-to-power (same author).
+The SMARD and netztransparenz clients are adapted from github.com/serikov-power-markets/de-power-market-ppa
+and github.com/serikov-power-markets/de-weather-to-power (same author).
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ ROOT = Path(os.environ.get("BESSMM_ROOT", Path(__file__).resolve().parents[2]))
 RAW = ROOT / "data" / "raw"
 TZ = "Europe/Berlin"
 HOURS = list(range(24))
-UA = {"User-Agent": "de-battery-multimarket (research; github.com/michaelserikov/de-battery-multimarket)"}
+UA = {"User-Agent": "de-battery-multimarket (research; github.com/serikov-power-markets/de-battery-multimarket)"}
 _session = requests.Session()
 _session.headers.update(UA)
 

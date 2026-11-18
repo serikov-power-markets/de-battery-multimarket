@@ -6,7 +6,7 @@ the real markets with forecasts instead of hindsight? A daily mixed-integer mode
 battery on public market data, January 2025 to September 2026 (638 days).
 
 Builds on the day-ahead battery models of
-[de-power-market-ppa](https://github.com/michaelserikov/de-power-market-ppa) (v0.3 arbitrage, v0.8
+[de-power-market-ppa](https://github.com/serikov-power-markets/de-power-market-ppa) (v0.3 arbitrage, v0.8
 scheduling under uncertainty) and adds the balancing capacity and intraday markets.
 
 ## Results (thousand EUR per MW and year, 1 MW / 2 MWh, 88% round trip)
