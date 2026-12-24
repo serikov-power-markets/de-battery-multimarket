@@ -105,3 +105,5 @@ hours, flat prices give no trades, aFRR-only sells the full power, high capacity
 trading, fixed decisions are respected and revenue adds up, stacking with perfect foresight bounds
 every other strategy, the day-ahead plan cannot sell undeliverable energy, and the parsers and the
 local-day conversion across a clock change.
+
+Code: MIT licence. Data keep the licences of their sources.
