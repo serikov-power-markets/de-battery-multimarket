@@ -25,7 +25,7 @@ Findings:
 - **aFRR capacity dominates.** Selling the full power as aFRR capacity in both directions earned
   about 263 thousand EUR per MW and year, more than three times day-ahead arbitrage (70 to 81).
   The value is falling: 294 in 2025, 220 (annualised) in January to September 2026, as monthly mean
-  upward capacity prices fell from 12 to 34 EUR/MW/h in 2025 to 7 to 15 in 2026.
+  upward capacity prices fell from 11 to 34 EUR/MW/h in 2025 to 7 to 15 in 2026.
 - **Downward aFRR follows the solar day.** Downward capacity prices peak in the blocks between 08:00
   and 20:00 from April to September (monthly means across all blocks up to 32 EUR/MW/h), when surplus solar makes
   absorbing energy valuable, and move with day-ahead spreads (figure below).
